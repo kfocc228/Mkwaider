@@ -1,0 +1,55 @@
+# Скопируйте этот файл как .env и заполните своими данными
+
+# ===== TELEGRAM BOT =====
+# Получите токен у @BotFather в Telegram
+TELEGRAM_BOT_TOKEN=1234567890:ABCdefGHIjklMNOpqrsTUVwxyz
+
+# ===== DATABASE =====
+DATABASE_PATH=crypto_bot.db
+
+# ===== BLOCKCHAIN RPC URLS =====
+# Ethereum (получите ключ на infura.io или alchemy.com)
+ETH_RPC_URL=https://mainnet.infura.io/v3/YOUR_INFURA_KEY
+
+# Binance Smart Chain (бесплатные публичные RPC)
+BSC_RPC_URL=https://bsc-dataseed1.binance.org/
+
+# Polygon (бесплатные публичные RPC)
+POLYGON_RPC_URL=https://polygon-rpc.com/
+
+# ===== API KEYS (OPTIONAL) =====
+INFURA_API_KEY=your_infura_key_here
+ALCHEMY_API_KEY=your_alchemy_key_here
+
+# ===== SECURITY =====
+# Сгенерируйте случайный 32-символьный ключ
+# Можно использовать: python -c "from cryptography.fernet import Fernet; print(Fernet.generate_key().decode())"
+ENCRYPTION_KEY=your_32_character_encryption_key_
+
+# ===== BOT SETTINGS =====
+MAX_WALLETS_PER_USER=5
+MAX_DEVICES_PER_USER=10
+MONITORING_INTERVAL=30
+
+# ===== ПРИМЕРЫ ПОЛУЧЕНИЯ КЛЮЧЕЙ =====
+
+# 1. Telegram Bot Token:
+#    - Найдите @BotFather в Telegram
+#    - Отправьте /newbot
+#    - Следуйте инструкциям
+#    - Скопируйте токен
+
+# 2. Infura API Key:
+#    - Зарегистрируйтесь на https://infura.io
+#    - Создайте новый проект
+#    - Скопируйте Project ID
+
+# 3. Alchemy API Key:
+#    - Зарегистрируйтесь на https://alchemy.com
+#    - Создайте новое приложение
+#    - Скопируйте API Key
+
+# 4. Encryption Key:
+#    - Выполните в Python:
+#      from cryptography.fernet import Fernet
+#      print(Fernet.generate_key().decode())
